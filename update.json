@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "url": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.0",
-  "apkUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.0/bcvpn.apk",
-  "notes": "## BC VPN v1.0.0\n\nRilis pertama **BC VPN** — aplikasi VPN WireGuard murni (tanpa browser) untuk **HP Android, Android TV, dan STB**.\n\n- Mengarahkan **seluruh trafik semua aplikasi** di perangkat melewati VPN (VPN level sistem lewat `VpnService` / WireGuard).\n- **Server Utama sudah terpasang bawaan** (config `.conf` sudah tertanam di dalam APK) — cukup tekan **HUBUNGKAN VPN**.\n- Bisa juga **impor file `.conf` kustom** lewat menu **Pengaturan VPN**, atau kembali ke server bawaan kapan saja.\n- **Ramah STB / Android TV**: UI gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher Leanback/TV, bisa berjalan di background meskipun tampilan aplikasi ditutup.\n- Menampilkan **IP publik, lokasi negara, dan endpoint server** secara langsung.\n- **Donasi QRIS**: menu khusus donasi dengan gambar QRIS yang bisa di-scan maupun dibagikan (untuk pengguna satu HP).\n- **Update aplikasi tanpa uninstall**: semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi **Cek Update Aplikasi** di dalam aplikasi (unduh otomatis + verifikasi SHA-256 + timpa versi lama).\n\nMinimum Android: **Android 7.0 (API 24)** ke atas.",
-  "sha256": "f234c1bd1e36dc80a26210f4638f7e97a52d238e6a4e9ee1892bafe08e80f5e1"
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "url": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.1",
+  "apkUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.1/bcvpn.apk",
+  "notes": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\nUnduh semua aplikasi gratis Ropick di satu tempat, sekali klik tanpa login. Bagikan alamat ropick.github.io ke teman atau keluarga yang memakai Android / STB.\n\nYang baru di BC VPN v1.0.1:\n- Tombol besar BC Store — Aplikasi Lainnya di layar utama (ramah remote STB / Android TV dengan bingkai fokus kuning).\n- Alamat ropick.github.io tampil langsung di layar utama, dan bila perangkat tidak punya browser, muncul dialog alamat lengkap dengan tombol Salin Alamat.\n\nRekomendasi pasangan: coba BC Browser — browser privat tanpa jejak dengan VPN Cloudflare WARP gratis sekali ketuk. Tersedia gratis di https://ropick.github.io/\n\nFitur utama BC VPN tetap lengkap:\n- VPN WireGuard murni untuk seluruh aplikasi di perangkat (VPN level sistem).\n- Server Utama sudah bawaan, tinggal tekan HUBUNGKAN VPN, atau impor file .conf kustom.\n- Tampilan gelap ramah remote TV/STB, jalan di background, info IP publik & lokasi.\n- Donasi QRIS dan update otomatis tanpa uninstall dengan verifikasi SHA-256.",
+  "sha256": "678c6e126d19a0fd32ddca4aba9686b2ed2cb7de05c5b2e7d3d823a56ef6f551"
 }
