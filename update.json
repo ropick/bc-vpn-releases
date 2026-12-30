@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "url": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.0",
+  "apkUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.0/bcvpn.apk",
+  "notes": "## BC VPN v1.0.0\n\nRilis pertama **BC VPN** — aplikasi VPN WireGuard murni (tanpa browser) untuk **HP Android, Android TV, dan STB**.\n\n- Mengarahkan **seluruh trafik semua aplikasi** di perangkat melewati VPN (VPN level sistem lewat `VpnService` / WireGuard).\n- **Server Utama sudah terpasang bawaan** (config `.conf` sudah tertanam di dalam APK) — cukup tekan **HUBUNGKAN VPN**.\n- Bisa juga **impor file `.conf` kustom** lewat menu **Pengaturan VPN**, atau kembali ke server bawaan kapan saja.\n- **Ramah STB / Android TV**: UI gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher Leanback/TV, bisa berjalan di background meskipun tampilan aplikasi ditutup.\n- Menampilkan **IP publik, lokasi negara, dan endpoint server** secara langsung.\n- **Donasi QRIS**: menu khusus donasi dengan gambar QRIS yang bisa di-scan maupun dibagikan (untuk pengguna satu HP).\n- **Update aplikasi tanpa uninstall**: semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi **Cek Update Aplikasi** di dalam aplikasi (unduh otomatis + verifikasi SHA-256 + timpa versi lama).\n\nMinimum Android: **Android 7.0 (API 24)** ke atas.",
+  "sha256": "f234c1bd1e36dc80a26210f4638f7e97a52d238e6a4e9ee1892bafe08e80f5e1"
+}
