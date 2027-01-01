@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "url": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.1",
-  "apkUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.1/bcvpn.apk",
-  "notes": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\nUnduh semua aplikasi gratis Ropick di satu tempat, sekali klik tanpa login. Bagikan alamat ropick.github.io ke teman atau keluarga yang memakai Android / STB.\n\nYang baru di BC VPN v1.0.1:\n- Tombol besar BC Store — Aplikasi Lainnya di layar utama (ramah remote STB / Android TV dengan bingkai fokus kuning).\n- Alamat ropick.github.io tampil langsung di layar utama, dan bila perangkat tidak punya browser, muncul dialog alamat lengkap dengan tombol Salin Alamat.\n\nRekomendasi pasangan: coba BC Browser — browser privat tanpa jejak dengan VPN Cloudflare WARP gratis sekali ketuk. Tersedia gratis di https://ropick.github.io/\n\nFitur utama BC VPN tetap lengkap:\n- VPN WireGuard murni untuk seluruh aplikasi di perangkat (VPN level sistem).\n- Server Utama sudah bawaan, tinggal tekan HUBUNGKAN VPN, atau impor file .conf kustom.\n- Tampilan gelap ramah remote TV/STB, jalan di background, info IP publik & lokasi.\n- Donasi QRIS dan update otomatis tanpa uninstall dengan verifikasi SHA-256.",
-  "sha256": "678c6e126d19a0fd32ddca4aba9686b2ed2cb7de05c5b2e7d3d823a56ef6f551"
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "url": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.1.0",
+  "apkUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.1.0/bcvpn.apk",
+  "notes": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\nUnduh semua aplikasi gratis Ropick di satu tempat, sekali klik tanpa login. Bagikan alamat ropick.github.io ke teman atau keluarga yang memakai Android / STB.\n\nYang baru di BC VPN v1.1.0:\n- Server Utama kini memakai Cloudflare WARP gratis dengan kunci WireGuard unik per perangkat. Beberapa HP/STB bisa tersambung bersamaan tanpa saling memutus.\n- Tidak ada lagi config Proton statis di dalam APK. Perangkat mendaftar otomatis saat pertama menyambung, lalu menyimpan kuncinya sendiri.\n- Impor file .conf WireGuard kustom tetap tersedia lewat Pengaturan VPN.\n- Sambung ulang di mode bawaan akan mendaftarkan perangkat baru sehingga IP keluar biasanya berganti.\n\nRekomendasi pasangan: coba BC Browser — browser privat tanpa jejak dengan VPN Cloudflare WARP gratis sekali ketuk. Tersedia gratis di https://ropick.github.io/\n\nFitur utama BC VPN tetap lengkap:\n- VPN WireGuard murni untuk seluruh aplikasi di perangkat (VPN level sistem).\n- Server Utama bawaan siap pakai, atau impor file .conf kustom.\n- Tampilan gelap ramah remote TV/STB, jalan di background, info IP publik & lokasi.\n- Donasi QRIS dan update otomatis tanpa uninstall dengan verifikasi SHA-256.",
+  "sha256": "816226f3d52b3b7aaaa9f9f710423d6c893326f04d68b5f212f8ef1e6bf4251e"
 }
